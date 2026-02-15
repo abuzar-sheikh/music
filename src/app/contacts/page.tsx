@@ -1,37 +1,49 @@
 import React from "react";
 
 const page = () => {
-  return (
-    <div className="flex items-center justify-center flex-col">
-      <h1 className="text-lg md:text-7xl mt-36 text-center font-sans font-bold mb-8  text-white">
-        Contact Us
-      </h1>
-      <p className="text-sm max-w-sm mt-2 text-center text-neutral-500 dark:text-neutral-300">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt
-        debitis ad officia odit recusandae consectetur nostrum. Numquam minus
-        aliquam nemo?
-      </p>
-      <form className="flex flex-col items-center mt-8 gap-3" action="">
-        <input
-          type="text"
-          placeholder="Your email address..."
-          className="boder px-4 py-2 bg-gray-100 active:bg-gray-400 text-sm"
-        />
-        <textarea
-          name="textarea"
-          id="textarea"
-          className="boder px-4 py-2 bg-gray-100 active:bg-gray-400 text-sm"
-        >
-          Your message
-        </textarea>
+   return (
+    <div className="min-h-screen w-full flex items-center justify-center bg-[#0b1324] px-4">
+      <div className="w-full max-w-3xl text-center">
+        
+        {/* Heading */}
+        <h1 className="text-white text-4xl md:text-5xl font-semibold mb-4">
+          Contact Us
+        </h1>
 
-        <button
-          className="px-4 py-2 bg-teal-300 hover:bg-teal-500 cursor-pointer dark:text-white text-sm font-normal"
-          type="submit"
-        >
-          Send Message
-        </button>
-      </form>
+        {/* Paragraph */}
+        <p className="text-gray-400 text-sm md:text-base max-w-2xl mx-auto mb-8">
+          We're here to help with any questions about our courses, programs, or
+          events. Reach out and let us know how we can assist you in your musical
+          journey.
+        </p>
+
+        {/* Form */}
+        <form className="space-y-5">
+          
+          {/* Email */}
+          <input
+            type="email"
+            placeholder="Your email address"
+            className="w-full h-14 rounded-lg bg-black/70 border border-white/10 px-4 text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition"
+          />
+
+          {/* Message */}
+          <textarea
+            placeholder="Your message"
+            rows={5}
+            className="w-full rounded-lg bg-black/70 border border-white/10 px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400 transition resize-none"
+          />
+
+          {/* Button */}
+          <button
+            type="submit"
+            className="w-full h-14 rounded-lg bg-cyan-500 text-black font-medium hover:bg-cyan-400 transition"
+          >
+            Send message
+          </button>
+
+        </form>
+      </div>
     </div>
   );
 };
